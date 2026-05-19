@@ -1,0 +1,35 @@
+{
+  "name": "democli",
+  "version": "1.0.0",
+  "description": "A demo CLI application built with commander.js",
+  "main": "src/index.js",
+  "bin": {
+    "democli": "src/index.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:cov": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "format": "prettier --write src/",
+    "prepare": "npm run format && npm run lint",
+    "validate": "npm outdated && npm audit"
+  },
+  "keywords": [
+    "cli",
+    "commander",
+    "demo"
+  ],
+  "author": "Demo CLI Project",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^2.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^5.0.0"
+  }
+}
